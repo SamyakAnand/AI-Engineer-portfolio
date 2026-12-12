@@ -32,11 +32,13 @@ Open the local URL printed by Next.js.
 Run the repository checks before proposing changes:
 
 ```bash
+npm run lint
 npm run typecheck
 npm test
 npm run build
 ```
 
+- **Lint** runs ESLint against the application source.
 - **Type check** catches TypeScript errors.
 - **Unit tests** exercise the project's tested behavior.
 - **Production build** checks that the application can be compiled for deployment.
@@ -56,7 +58,7 @@ Consult the source and example environment file for the exact configuration requ
 
 1. Create a focused branch from `main`.
 2. Keep changes scoped to one user-visible improvement or maintenance concern.
-3. Run type checking, unit tests, and the production build.
+3. Run linting, type checking, unit tests, and the production build.
 4. For visual changes, include before/after screenshots and verify mobile behavior.
 5. Describe any environment, browser, or deployment assumptions in the pull request.
 
