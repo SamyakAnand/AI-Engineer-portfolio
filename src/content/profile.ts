@@ -63,6 +63,8 @@ export const profile: Profile = {
   // Keep this directory aligned with every project registered in ./projects.ts.
   // The UI derives category counts from this list, so omitted IDs silently appear as zero.
   projects: [
+    'hair-atelier',
+    'reshma-khapangi-portfolio',
     'nexus',
     'argus',
     'shiro',
